@@ -1,0 +1,17 @@
+
+> pahal-an-initiative@1.0.0 dev
+> next dev --port 3000
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.158.169.226:3000
+✓ Ready in 5.6s
+Creating turbopack project {
+  dir: 'C:\\Users\\ram\\Desktop\\coachings\\pahalaninitiative',
+  testMode: true
+}
+
+○ Compiling / ...
+ GET / 200 in 11.4s (next.js: 9.3s, application-code: 2.1s)
+ GET / 200 in 11.3s (next.js: 9.6s, application-code: 1739ms)
+[?25h
